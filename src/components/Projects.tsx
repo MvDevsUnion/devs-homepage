@@ -9,6 +9,7 @@ import {
   Cat,
   Tv,
   PenLine,
+  QrCode,
 } from "lucide-react";
 import { motion } from "motion/react";
 
@@ -65,6 +66,17 @@ const projects = [
     impact: "",
     link: "https://whoisfishie.github.io/CTRLehNukureveyne/",
     linkLabel: "View Site",
+  },
+  {
+    icon: QrCode,
+    codename: "hura-blog",
+    title: "Hura Heritage Blog",
+    description:
+      "The Hura island council maintains billboards with details about local locations and history. QR code stickers on those boards will link to richer digital versions, built on a Quartz fork so the council can keep content up to date with simple Markdown notes.",
+    impact:
+      "The team is traveling to Hura to digitize the existing billboard content and train council staff to maintain it themselves.",
+    link: "https://github.com/MvDevsUnion/devs-homepage/issues/3",
+    linkLabel: "View Proposal",
   },
   {
     icon: PenLine,
